@@ -1,0 +1,20 @@
+# Core dependencies
+torch>=2.0.0
+diffusers>=0.25.0
+transformers>=4.35.0
+accelerate>=0.25.0
+
+# Video processing
+pillow>=10.0.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+
+# Metrics (optional)
+numpy>=1.24.0
+scikit-image>=0.21.0
+opencv-python>=4.8.0
+lpips>=0.1.4
+
+# Utilities
+tqdm>=4.66.0
+pyyaml>=6.0.0

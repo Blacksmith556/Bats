@@ -1,0 +1,36 @@
+# BATS Default Configuration
+
+# Model settings
+model:
+  name: "THUDM/CogVideoX-2b"
+  dtype: "bfloat16"
+
+# Video settings
+video:
+  num_frames: 16
+  height: 352
+  width: 480
+  fps: 8
+
+# Denoising settings
+denoising:
+  num_inference_steps: 50
+  guidance_scale: 6.0
+
+# BATS settings
+bats:
+  warmup_steps: 10
+  window_size: 5
+  min_rise_ratio: 0.75
+  ema_beta: 0.3
+
+# Budget presets
+budgets:
+  high_quality: 90    # 1.11x speedup
+  balanced: 80        # 1.25x speedup
+  fast: 70            # 1.43x speedup
+
+# Output settings
+output:
+  video_dir: "outputs/videos"
+  results_dir: "outputs/results"
